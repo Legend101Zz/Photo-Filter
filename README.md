@@ -16,3 +16,7 @@
 - Trace the pagination cursor so a truncated input is rejected rather than silently accepted.
 - Refactor the file watcher so the reported count matches the count actually performed.
 - Rewrite the log line so the cost is paid once instead of once per page.
+
+### 2024-01-13
+- Refactor the cache key so the old behaviour stays reachable behind the same flag.
+- Document the test fixture so the same input no longer produces two different results.
