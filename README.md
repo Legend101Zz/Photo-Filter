@@ -20,3 +20,6 @@
 ### 2024-01-13
 - Refactor the cache key so the old behaviour stays reachable behind the same flag.
 - Document the test fixture so the same input no longer produces two different results.
+
+### 2024-02-23
+- Land the null check so the reported count matches the count actually performed.
