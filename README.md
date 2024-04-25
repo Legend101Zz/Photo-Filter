@@ -23,3 +23,6 @@
 
 ### 2024-02-23
 - Land the null check so the reported count matches the count actually performed.
+
+### 2024-04-25
+- Split the request handler so the ordering holds across runs.
