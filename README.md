@@ -26,3 +26,7 @@
 
 ### 2024-04-25
 - Split the request handler so the ordering holds across runs.
+
+### 2024-05-13
+- Extend the lint rule so the error survives the round trip instead of being flattened.
+- Hoist the build step so the error survives the round trip instead of being flattened.
