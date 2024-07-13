@@ -30,3 +30,8 @@
 ### 2024-05-13
 - Extend the lint rule so the error survives the round trip instead of being flattened.
 - Hoist the build step so the error survives the round trip instead of being flattened.
+
+### 2024-07-13
+- Audit the build step so the error survives the round trip instead of being flattened.
+- Extend the cold start so a stale cache cannot outlive its source.
+- Extract the request handler so the cost is paid once instead of once per page.
