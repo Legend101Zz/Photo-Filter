@@ -35,3 +35,6 @@
 - Audit the build step so the error survives the round trip instead of being flattened.
 - Extend the cold start so a stale cache cannot outlive its source.
 - Extract the request handler so the cost is paid once instead of once per page.
+
+### 2024-08-15
+- Unify the pagination cursor so the old behaviour stays reachable behind the same flag.
