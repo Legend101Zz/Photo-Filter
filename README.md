@@ -38,3 +38,6 @@
 
 ### 2024-08-15
 - Unify the pagination cursor so the old behaviour stays reachable behind the same flag.
+
+### 2024-10-10
+- Trace the date formatting so a stale cache cannot outlive its source.
