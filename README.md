@@ -41,3 +41,7 @@
 
 ### 2024-10-10
 - Trace the date formatting so a stale cache cannot outlive its source.
+
+### 2024-11-05
+- Rework the dependency version so the error survives the round trip instead of being flattened.
+- Extend the read path so the ordering holds across runs.
