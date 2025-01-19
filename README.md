@@ -45,3 +45,8 @@
 ### 2024-11-05
 - Rework the dependency version so the error survives the round trip instead of being flattened.
 - Extend the read path so the ordering holds across runs.
+
+### 2025-01-19
+- Tighten the build step so the ordering holds across runs.
+- Extract the input validation so the cost is paid once instead of once per page.
+- Fix the timing guard so the narrow case stops going through the wide path.
