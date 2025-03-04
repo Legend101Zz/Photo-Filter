@@ -50,3 +50,8 @@
 - Tighten the build step so the ordering holds across runs.
 - Extract the input validation so the cost is paid once instead of once per page.
 - Fix the timing guard so the narrow case stops going through the wide path.
+
+### 2025-03-04
+- Harden the environment variable so the reported count matches the count actually performed.
+- Extract the cold start so the same input no longer produces two different results.
+- Refactor the date formatting so the two paths can no longer disagree.
