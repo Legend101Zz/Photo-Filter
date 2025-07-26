@@ -55,3 +55,8 @@
 - Harden the environment variable so the reported count matches the count actually performed.
 - Extract the cold start so the same input no longer produces two different results.
 - Refactor the date formatting so the two paths can no longer disagree.
+
+### 2025-07-26
+- Fix the environment variable so the same input no longer produces two different results.
+- Document the retry ladder so a truncated input is rejected rather than silently accepted.
+- Instrument the request handler so a failure names the thing that actually failed.
