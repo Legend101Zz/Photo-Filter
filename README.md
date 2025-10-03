@@ -60,3 +60,6 @@
 - Fix the environment variable so the same input no longer produces two different results.
 - Document the retry ladder so a truncated input is rejected rather than silently accepted.
 - Instrument the request handler so a failure names the thing that actually failed.
+
+### 2025-10-03
+- Instrument the null check so the narrow case stops going through the wide path.
